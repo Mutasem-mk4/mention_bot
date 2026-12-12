@@ -9381,7 +9381,7 @@
       "first_name": "ui| 𝐀𝐇𝐌𝐄𝐃",
       "full_name": "ui| 𝐀𝐇𝐌𝐄𝐃",
       "multiplier": 1,
-      "message_count": 1
+      "message_count": 3
     },
     "8160389932": {
       "username": "SAE_2009",
@@ -9432,6 +9432,12 @@
     },
     "username_lorynai_38": {
       "username": "Lorynai_38",
+      "multiplier": 1
+    },
+    "9010197371": {
+      "username": "yourfavplayer11",
+      "first_name": "oMnia",
+      "full_name": "oMnia",
       "multiplier": 1
     }
   },
