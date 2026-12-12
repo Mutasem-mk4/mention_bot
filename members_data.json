@@ -9367,7 +9367,7 @@
       "first_name": "عـــمـــر مـــحـــمـــد",
       "full_name": "عـــمـــر مـــحـــمـــد",
       "multiplier": 1,
-      "message_count": 110
+      "message_count": 112
     },
     "8241170787": {
       "username": "hudaaaly",
@@ -9381,7 +9381,7 @@
       "first_name": "ui| 𝐀𝐇𝐌𝐄𝐃",
       "full_name": "ui| 𝐀𝐇𝐌𝐄𝐃",
       "multiplier": 1,
-      "message_count": 7
+      "message_count": 9
     },
     "8160389932": {
       "username": "SAE_2009",
@@ -9402,7 +9402,7 @@
       "first_name": "JANA HANY",
       "full_name": "JANA HANY",
       "multiplier": 1,
-      "message_count": 27
+      "message_count": 28
     },
     "7533918584": {
       "username": "IDK_06",
@@ -9426,10 +9426,6 @@
       "username": "elshazlyfr",
       "multiplier": 1
     },
-    "username_eman_h15": {
-      "username": "eman_h15",
-      "multiplier": 1
-    },
     "username_lorynai_38": {
       "username": "Lorynai_38",
       "multiplier": 1
@@ -9439,6 +9435,13 @@
       "first_name": "oMnia",
       "full_name": "oMnia",
       "multiplier": 1
+    },
+    "8657549024": {
+      "username": "eman_h15",
+      "first_name": "Eman",
+      "full_name": "Eman",
+      "multiplier": 1,
+      "message_count": 1
     }
   },
   "-1005916533130": {
