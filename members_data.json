@@ -9380,7 +9380,8 @@
       "username": "A5MAAAADDDD",
       "first_name": "ui| 𝐀𝐇𝐌𝐄𝐃",
       "full_name": "ui| 𝐀𝐇𝐌𝐄𝐃",
-      "multiplier": 1
+      "multiplier": 1,
+      "message_count": 1
     },
     "8160389932": {
       "username": "SAE_2009",
@@ -9416,6 +9417,14 @@
       "full_name": "𝑲𝒆𝒏𝒛𝒚",
       "multiplier": 1,
       "message_count": 1
+    },
+    "username_ahmedjarhy": {
+      "username": "AhmedJarhy",
+      "multiplier": 1
+    },
+    "username_elshazlyfr": {
+      "username": "elshazlyfr",
+      "multiplier": 1
     }
   },
   "-1005916533130": {
