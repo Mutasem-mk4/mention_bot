@@ -9367,7 +9367,7 @@
       "first_name": "عـــمـــر مـــحـــمـــد",
       "full_name": "عـــمـــر مـــحـــمـــد",
       "multiplier": 1,
-      "message_count": 113
+      "message_count": 116
     },
     "8241170787": {
       "username": "hudaaaly",
@@ -9422,10 +9422,6 @@
       "username": "AhmedJarhy",
       "multiplier": 1
     },
-    "username_lorynai_38": {
-      "username": "Lorynai_38",
-      "multiplier": 1
-    },
     "9010197371": {
       "username": "yourfavplayer11",
       "first_name": "oMnia",
@@ -9437,7 +9433,7 @@
       "first_name": "Eman",
       "full_name": "Eman",
       "multiplier": 1,
-      "message_count": 1
+      "message_count": 3
     },
     "1723538634": {
       "username": "ma_Hasan29",
@@ -9458,7 +9454,7 @@
       "first_name": "Reida",
       "full_name": "Reida Magdy",
       "multiplier": 1,
-      "message_count": 7
+      "message_count": 9
     },
     "7106846279": {
       "username": "m8rr6",
@@ -9478,6 +9474,13 @@
       "username": "elshazlyfr",
       "first_name": "Elshzly",
       "full_name": "Elshzly",
+      "multiplier": 1,
+      "message_count": 1
+    },
+    "7386608789": {
+      "username": "Lorynai_38",
+      "first_name": "Lorien",
+      "full_name": "Lorien",
       "multiplier": 1,
       "message_count": 1
     }
