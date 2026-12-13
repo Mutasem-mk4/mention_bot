@@ -9367,7 +9367,7 @@
       "first_name": "عـــمـــر مـــحـــمـــد",
       "full_name": "عـــمـــر مـــحـــمـــد",
       "multiplier": 1,
-      "message_count": 112
+      "message_count": 113
     },
     "8241170787": {
       "username": "hudaaaly",
@@ -9388,14 +9388,14 @@
       "first_name": "يارب سلمى تقفل من الرابعه",
       "full_name": "يارب سلمى تقفل من الرابعه",
       "multiplier": 1,
-      "message_count": 4
+      "message_count": 19
     },
     "1611815480": {
       "username": "hekaro27",
       "first_name": "𝗛𝗘𝗞𝗔𝗥𝗢",
       "full_name": "𝗛𝗘𝗞𝗔𝗥𝗢",
       "multiplier": 1,
-      "message_count": 42
+      "message_count": 48
     },
     "7397860028": {
       "username": "Mysay_Jana",
@@ -9409,21 +9409,17 @@
       "first_name": "حَــلا | 🪐",
       "full_name": "حَــلا | 🪐",
       "multiplier": 1,
-      "message_count": 3
+      "message_count": 4
     },
     "8928637198": {
       "username": "kw_1ll",
       "first_name": "𝑲𝒆𝒏𝒛𝒚",
       "full_name": "𝑲𝒆𝒏𝒛𝒚",
       "multiplier": 1,
-      "message_count": 5
+      "message_count": 9
     },
     "username_ahmedjarhy": {
       "username": "AhmedJarhy",
-      "multiplier": 1
-    },
-    "username_elshazlyfr": {
-      "username": "elshazlyfr",
       "multiplier": 1
     },
     "username_lorynai_38": {
@@ -9462,19 +9458,26 @@
       "first_name": "Reida",
       "full_name": "Reida Magdy",
       "multiplier": 1,
-      "message_count": 5
+      "message_count": 7
     },
     "7106846279": {
       "username": "m8rr6",
       "first_name": "Maryam",
       "full_name": "Maryam Mohamed |🇪🇬",
       "multiplier": 1,
-      "message_count": 2
+      "message_count": 6
     },
     "1084331838": {
       "username": "Retaj2027",
       "first_name": "𝑅𝐸𝑇𝐴𝐽",
       "full_name": "𝑅𝐸𝑇𝐴𝐽",
+      "multiplier": 1,
+      "message_count": 1
+    },
+    "5955547362": {
+      "username": "elshazlyfr",
+      "first_name": "Elshzly",
+      "full_name": "Elshzly",
       "multiplier": 1,
       "message_count": 1
     }
