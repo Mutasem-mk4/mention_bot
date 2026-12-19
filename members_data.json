@@ -8878,7 +8878,7 @@
       "first_name": "Maya Alkhayat",
       "full_name": "Maya Alkhayat",
       "multiplier": 1,
-      "message_count": 77
+      "message_count": 78
     },
     "5563807912": {
       "first_name": "𝐋𝐲𝐧𝐞",
@@ -9060,6 +9060,13 @@
       "last_name": null,
       "full_name": "Abdullah",
       "username": "Ab_hm05",
+      "multiplier": 1
+    },
+    "9261609785": {
+      "first_name": "Arwa",
+      "last_name": null,
+      "full_name": "Arwa",
+      "username": "arwa_20077",
       "multiplier": 1
     }
   },
