@@ -9599,7 +9599,7 @@
       "first_name": "Luna",
       "full_name": "Luna Hnedy",
       "multiplier": 1,
-      "message_count": 8
+      "message_count": 11
     },
     "5342054073": {
       "username": null,
@@ -9626,6 +9626,13 @@
       "username": "Naseemja",
       "first_name": "𝑵𝒂𝒔𝒆𝒆𝒎 𝑱𝒂𝒓𝒂𝒔𝒉",
       "full_name": "𝑵𝒂𝒔𝒆𝒆𝒎 𝑱𝒂𝒓𝒂𝒔𝒉",
+      "multiplier": 1,
+      "message_count": 1
+    },
+    "1081870083": {
+      "username": "rama_mokdad",
+      "first_name": "Rama Almokdad",
+      "full_name": "Rama Almokdad",
       "multiplier": 1,
       "message_count": 1
     }
