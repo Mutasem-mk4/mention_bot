@@ -8709,7 +8709,7 @@
       "first_name": "مُحَــمَّد بـَـكْــر",
       "full_name": "مُحَــمَّد بـَـكْــر ︎سَــحْـلُــوْل",
       "multiplier": 1,
-      "message_count": 309
+      "message_count": 310
     },
     "8753100681": {
       "username": "NjM0077",
@@ -8873,11 +8873,11 @@
       "message_count": 214
     },
     "8058271035": {
-      "username": "mayaalkhayat",
       "first_name": "Maya Alkhayat",
+      "last_name": null,
       "full_name": "Maya Alkhayat",
-      "multiplier": 1,
-      "message_count": 177
+      "username": "mayaalkhayat",
+      "multiplier": 1
     },
     "5563807912": {
       "first_name": "𝐋𝐲𝐧𝐞",
@@ -9053,7 +9053,7 @@
       "full_name": "Zeina Aldanaf",
       "username": "Itsme_zeina",
       "multiplier": 1,
-      "message_count": 22
+      "message_count": 26
     },
     "8529015271": {
       "first_name": "Abdullah",
