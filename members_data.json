@@ -9852,6 +9852,10 @@
       "full_name": "ANAS",
       "multiplier": 1,
       "message_count": 1
+    },
+    "username_all": {
+      "username": "all",
+      "multiplier": 1
     }
   }
 }
